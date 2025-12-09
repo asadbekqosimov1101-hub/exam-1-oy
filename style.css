@@ -1,0 +1,85 @@
+h1{
+    background-color: rgb(74, 156, 233);
+    border: 2px solid red;
+    border-radius: 30px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.color{
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3{
+     background-color: yellow;
+     color: green;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h4{
+    background-color: yellow;
+     color: green;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.great{
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.button{
+    width: 210px;
+    height: 30px;
+    background-color: rgb(15, 118, 236);
+    color: white;
+    border: 2px solid rgb(138, 138, 225);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table, th, td{
+border: 1px solid rgb(255, 255, 255);
+border-collapse: collapse;
+text-align: center;
+font-size: 15px;
+font-family: Arial, Helvetica, sans-serif;
+padding: 10px;
+}
+
+.green{
+    background-color: green;
+    color: white;
+}
+
+.blue{
+    background-color: rgb(0, 97, 187);
+    color: white;
+}
+
+.red{
+    background-color: red;
+}
+
+.black{
+    background-color: black;
+}
+
+td{
+    color: white;
+}
+
+.rasm{
+    margin-left: 30px;
+}
+.red2{
+    color: red;
+}
+.video{
+    margin-left: 250px;
+}
+.p{
+    color: green;
+}
